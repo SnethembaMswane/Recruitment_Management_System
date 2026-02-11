@@ -6,7 +6,7 @@ Initium Venture Solutions is an enterprise-grade HR recruitment platform designe
 
 The platform is built with a strong emphasis on **security**, **data integrity**, **scalability**, and **maintainability**, making it suitable for enterprise and multi-tenant environments.
 
----
+
 
 ## Key Objectives
 
@@ -16,7 +16,7 @@ The platform is built with a strong emphasis on **security**, **data integrity**
 * Support high-volume applications and HR workflows
 * Ensure compliance with modern security best practices
 
----
+
 
 ## System Architecture
 
@@ -31,7 +31,7 @@ The platform follows a modular, service-oriented architecture consisting of:
 
 All components are loosely coupled to allow independent scaling and future extensibility.
 
----
+
 
 ## Technology Stack
 
