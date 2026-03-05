@@ -1,12 +1,10 @@
-# Initium Venture Solutions – Enterprise HR Recruitment Platform
+# eRecruitment Management System
 
-## Executive Summary
+## Summary
 
-Initium Venture Solutions is an enterprise-grade HR recruitment platform designed and implemented to support secure, scalable, and efficient hiring workflows for modern organizations. The system enables HR teams to manage vacancies, candidates, applications, and interviews through a unified, role-based platform while providing applicants with a streamlined and transparent recruitment experience.
+eRecruitment Management System is an enterprise-grade HR recruitment platform designed and implemented to support secure, scalable, and efficient hiring workflows for modern organizations. The system enables HR teams to manage vacancies, candidates, applications, and interviews through a unified, role-based platform while providing applicants with a streamlined and transparent recruitment experience.
 
 The platform is built with a strong emphasis on **security**, **data integrity**, **scalability**, and **maintainability**, making it suitable for enterprise and multi-tenant environments.
-
-
 
 ## Key Objectives
 
@@ -15,8 +13,6 @@ The platform is built with a strong emphasis on **security**, **data integrity**
 * Provide real-time visibility into recruitment pipelines
 * Support high-volume applications and HR workflows
 * Ensure compliance with modern security best practices
-
-
 
 ## System Architecture
 
@@ -30,7 +26,6 @@ The platform follows a modular, service-oriented architecture consisting of:
 * **Email & Notification Services**
 
 All components are loosely coupled to allow independent scaling and future extensibility.
-
 
 
 ## Technology Stack
