@@ -52,8 +52,6 @@ All components are loosely coupled to allow independent scaling and future exten
 * Environment-based configuration
 * CDN-ready static asset deployment
 
----
-
 ## Application Structure
 
 ```
@@ -70,8 +68,6 @@ src/
 ├── lib/                 # Utility functions
 └── pages/               # Route-level pages
 ```
-
----
 
 ## Core Capabilities
 
@@ -91,8 +87,6 @@ src/
 * Bulk and transactional email communication
 * Recruitment analytics and reporting
 * Team and role management
-
----
 
 ## Data Model Overview
 
@@ -116,8 +110,6 @@ The system uses a normalized relational schema designed for consistency, auditab
 
 All data access is governed by Row Level Security policies.
 
----
-
 ## Authentication & Authorization
 
 ### Authentication
@@ -137,7 +129,6 @@ All data access is governed by Row Level Security policies.
 * `admin`
 * `user`
 
----
 
 ## Security Model
 
@@ -162,8 +153,6 @@ All data access is governed by Row Level Security policies.
 * No hardcoded credentials
 * Principle of least privilege applied throughout the system
 
----
-
 ## Serverless Services
 
 ### Email Notification Service
@@ -180,8 +169,6 @@ Handles transactional and bulk email delivery for recruitment workflows.
 
 Automated scheduled service responsible for sending interview reminders to candidates and interviewers.
 
----
-
 ## Deployment Model
 
 ### Frontend Deployment
@@ -196,8 +183,6 @@ Automated scheduled service responsible for sending interview reminders to candi
 * Database migrations applied through controlled change management
 * Secrets configured via environment variables
 
----
-
 ## Environment Configuration
 
 ### Required Environment Variables
@@ -208,7 +193,6 @@ Automated scheduled service responsible for sending interview reminders to candi
 | `VITE_SUPABASE_PUBLISHABLE_KEY` | Public API key      |
 | `VITE_SUPABASE_PROJECT_ID`      | Project identifier  |
 
----
 
 ## Operational Considerations
 
@@ -230,8 +214,6 @@ Automated scheduled service responsible for sending interview reminders to candi
 * Email delivery logged
 * Role-based access enforced at the database layer
 
----
-
 ## Recommended Operational Practices
 
 * Regular review of access roles and permissions
@@ -240,8 +222,6 @@ Automated scheduled service responsible for sending interview reminders to candi
 * Monitoring of serverless execution logs
 * Backup and restore testing
 
----
-
 ## Intended Use Cases
 
 * Corporate HR departments
@@ -249,19 +229,13 @@ Automated scheduled service responsible for sending interview reminders to candi
 * Internal talent acquisition teams
 * Multi-department hiring operations
 
----
-
 ## Ownership & Maintenance
 
 This platform was architected, implemented, and maintained by **Initium Venture Solutions**. The system is designed for long-term evolution, allowing new features, integrations, and workflows to be introduced without compromising security or stability.
 
----
-
 ## License
 
 This project is proprietary and intended for authorized use only.
-
----
 
 *Last updated: January 2026*
 
